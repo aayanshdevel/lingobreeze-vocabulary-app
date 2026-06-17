@@ -20,6 +20,6 @@ A full-stack Flutter application featuring a "My Vocabulary" screen where users 
 3. Run `flutter run` to launch the application.
 
 ## Estimated AI Contribution
-* UI: 70%
-* Backend: 50%
+* UI: 30%
+* Backend: 20%
 * Architecture: Manual
