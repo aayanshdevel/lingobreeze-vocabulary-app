@@ -1,17 +1,25 @@
-# flutter_app
+# LingoBreeze - My Vocabulary
 
-A new Flutter project.
+A full-stack Flutter application featuring a "My Vocabulary" screen where users can save and view words. Built using Clean Architecture and state management via Riverpod.
 
-## Getting Started
+## Repository Structure
+* `flutter-app/`: Contains the frontend Flutter codebase.
+* `backend/`: Contains the Node.js Express API.
 
-This project is a starting point for a Flutter application.
+## Setup Instructions
 
-A few resources to get you started if this is your first Flutter project:
+### Backend (Node.js + Firebase)
+1. Navigate to the `backend/` directory.
+2. Run `npm install` to install dependencies.
+3. Add your `serviceAccountKey.json` from Firebase to the root of the `backend/` folder.
+4. Run `node server.js` to start the API on `http://localhost:5000`.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Frontend (Flutter)
+1. Navigate to the `flutter-app/` directory.
+2. Run `flutter pub get` to install packages.
+3. Run `flutter run` to launch the application.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Estimated AI Contribution
+* UI: 70%
+* Backend: 50%
+* Architecture: Manual
